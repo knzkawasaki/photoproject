@@ -1,0 +1,17 @@
+<!--ベーステンプレートを適用する-->
+{% extends 'base.html' %}
+<!--ヘッダー情報のページタイトルを設定する-->
+{% block title %}Photo Gallery{% endblock %}
+
+  {% block contents %}
+
+  <!--タイトルテンプレートの読み込み  -->
+  {% include "photos_title.html" %}
+
+  <!--投稿一覧テンプレートの読み込み-->
+  {% include "photos_list.html" %}
+
+  <!--ページネーションの読み込み-->
+  {% include "pagination.html" %}
+
+  {% endblock %}
